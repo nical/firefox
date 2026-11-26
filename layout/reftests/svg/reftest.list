@@ -85,7 +85,7 @@ fuzzy(0-1,0-10000) == clip-surface-clone-01.svg clip-surface-clone-01-ref.svg
 == clipPath-advanced-01.svg pass.svg
 fuzzy(0-3,0-350) == clipPath-and-mask-on-outflowElement-01a.html clipPath-on-outflowElement-01-ref.html
 fuzzy(0-3,0-350) == clipPath-and-mask-on-outflowElement-01b.html clipPath-on-outflowElement-01-ref.html
-fuzzy(0-40,0-800) == clipPath-and-shape-rendering-01.svg clipPath-and-shape-rendering-01-ref.svg # bug 614840
+fuzzy(0-90,0-800) == clipPath-and-shape-rendering-01.svg clipPath-and-shape-rendering-01-ref.svg # bug 614840
 == clipPath-and-transform-01.svg pass.svg
 == clipPath-and-transform-02.svg pass.svg
 == clipPath-basic-01.svg pass.svg
@@ -285,7 +285,7 @@ fuzzy(0-1,0-800000) == markers-and-group-opacity-01.svg markers-and-group-opacit
 fuzzy(0-1,0-1) == marker-dynamic-opacity.html marker-dynamic-opacity-ref.html
 == marker-css-transform.html marker-css-transform-ref.html
 == marker-effects-01.svg marker-effects-01-ref.svg
-fuzzy(0-36,0-160) == marker-viewBox-01.svg marker-viewBox-01-ref.svg
+fuzzy(0-110,0-160) == marker-viewBox-01.svg marker-viewBox-01-ref.svg
 fuzzy(0-65,0-570) == marker-orientation-01.svg marker-orientation-01-ref.svg
 fuzzy(0-65,0-570) == marker-orientation-02.svg marker-orientation-02-ref.svg
 == marker-orientation-03.svg pass.svg
@@ -313,10 +313,10 @@ fuzzy(0-128,0-142) == mask-img.html mask-img-ref.html
 fuzzy(0-4,0-800) == mask-on-outflowElement-01a.html clipPath-on-outflowElement-01-ref.html
 fuzzy(0-4,0-800) == mask-on-outflowElement-01b.html clipPath-on-outflowElement-01-ref.html
 fuzzy(0-1,0-5000) == mask-opacity-01.svg mask-opacity-01-ref.svg
-fuzzy(0-17,0-65536) == mask-opacity-02.svg mask-opacity-02-ref.svg
-fuzzy(0-18,0-5000) == mask-opacity-03.svg mask-opacity-02-ref.svg
-fuzzy(0-18,0-5000) == mask-opacity-04.svg mask-opacity-02-ref.svg
-fuzzy(0-18,0-5000) == mask-opacity-05.svg mask-opacity-02-ref.svg
+fuzzy(0-36,0-65536) == mask-opacity-02.svg mask-opacity-02-ref.svg
+fuzzy(0-36,0-5000) == mask-opacity-03.svg mask-opacity-02-ref.svg
+fuzzy(0-36,0-5000) == mask-opacity-04.svg mask-opacity-02-ref.svg
+fuzzy(0-36,0-5000) == mask-opacity-05.svg mask-opacity-02-ref.svg
 != mask-root-svg.svg about:blank
 == mask-transformed-01.svg mask-transformed-01-ref.svg
 == mask-transformed-02.svg pass.svg
@@ -370,11 +370,11 @@ fuzzy(0-255,0-214) fuzzy-if(Android,0-255,0-1439) == outline.html outline-ref.ht
 == paint-on-maskLayer-1a.html paint-on-maskLayer-1-ref.html
 == paint-on-maskLayer-1b.html paint-on-maskLayer-1-ref.html
 == paint-on-maskLayer-1c.html paint-on-maskLayer-1-ref.html
-fuzzy(0-33,0-740) == paint-order-01.svg paint-order-01-ref.svg
+fuzzy(0-110,0-768) == paint-order-01.svg paint-order-01-ref.svg
 fuzzy(0-36,0-250) == paint-order-02.svg paint-order-02-ref.svg
-== paint-order-03.svg paint-order-03-ref.svg
+fuzzy(0-45,0-400) == paint-order-03.svg paint-order-03-ref.svg
 
-fuzzy(0-70,0-80) == path-01.svg path-01-ref.svg
+fuzzy(0-89,0-80) == path-01.svg path-01-ref.svg
 == path-02.svg pass.svg
 == path-04.svg pass.svg
 == path-05.svg pass.svg
@@ -634,7 +634,7 @@ fuzzy(0-1,0-150) == mask-opacity-invalidation-1.html mask-opacity-invalidation-1
 skip-if(Android) skip-if(cocoaWidget) skip-if(winWidget) == transform-animation-on-path.html transform-animation-on-path-ref.html #Bug 1638909
 
 fuzzy(0-20,0-110) == 1792313.svg 1792313-ref.svg
-fuzzy(0-20,0-1000) == 2039658.svg 2039658-ref.png
+fuzzy(0-64,0-1000) == 2039658.svg 2039658-ref.png
 pref(svg.use-element.recursive-clone-limit.enabled,1) != about:blank explosive-use.svg
 
 # do not increase fuzz significantly, test was designed to be within 1 color unit

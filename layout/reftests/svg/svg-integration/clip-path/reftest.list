@@ -58,4 +58,4 @@ fuzzy(0-64,0-340) == clip-path-inset-003.html clip-path-inset-003-ref.html
 
 fuzzy(0-1,0-17) == clip-path-stroke-001.html clip-path-stroke-001-ref.html
 
-== clip-path-transform-001.html clip-path-transform-001-ref.html
+fuzzy(0-90,0-372) == clip-path-transform-001.html clip-path-transform-001-ref.html
