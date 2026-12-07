@@ -8710,7 +8710,7 @@
 # blend twice, like HTML text with a translucent color does.
 - name: gfx.webrender.svg-text.fill-opacity
   type: RelaxedAtomicBool
-  value: false
+  value: true
   mirror: always
 
 # clip-path: url(#clipPath) referencing a <clipPath> with a single rect,
