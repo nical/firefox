@@ -39,7 +39,8 @@ void main(void) {
 
     gl_Position = uTransform * vec4(task_rect.p0 + pos, float(prim.z_id), 1.0);
 
-    pattern_vertex(PatternInput(pos, ivec2(0)));
+    vec2 pattern_pos = pos * prim.pattern_transform.xy + prim.pattern_transform.zw;
+    pattern_vertex(PatternInput(pattern_pos, prim.pattern_input));
 }
 
 #endif
