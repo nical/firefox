@@ -33,6 +33,9 @@
 /// - vec4 pattern_fragment(vec4 base_color)
 ///```
 ///
+/// Alternatively, a shader that includes pattern.glsl before ps_quad uses the
+/// PatternInput entry point, which patterns share with other primitive shaders.
+///
 /// A shader that defines WR_QUAD_ROUNDED_CLIP before including ps_quad can apply
 /// a rounded rectangle clip with a uniform circular radius (QF_ROUNDED_RECT_CLIP).
 /// The clip is in the same space as the quad's bounds, which must be device space.
@@ -262,7 +265,11 @@ VertexInfo write_vertex(vec2 local_pos,
     return vi;
 }
 
+#ifdef WR_PATTERN_INPUT
+void pattern_vertex(PatternInput info);
+#else
 void pattern_vertex(PrimitiveInfo prim);
+#endif
 
 vec2 scale_offset_map_point(vec4 scale_offset, vec2 p) {
     return p * scale_offset.xy + scale_offset.zw;
@@ -462,7 +469,11 @@ void main() {
     }
 
     antialiasing_vertex(prim);
+#ifdef WR_PATTERN_INPUT
+    pattern_vertex(PatternInput(prim.local_pos, prim.pattern_input));
+#else
     pattern_vertex(prim);
+#endif
 }
 #endif
 
